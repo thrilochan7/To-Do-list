@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "thrilochanreddy/imt2023527"
+        DOCKER_IMAGE = "svnsaisathvik/imt2023527"
         TAG = "${env.BUILD_NUMBER}"
     }
 
